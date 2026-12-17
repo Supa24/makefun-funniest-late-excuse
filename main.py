@@ -1,4 +1,8 @@
-"""One Line: The Funniest Excuse for Being Late to Work — a toddler ransom."""
+"""One Line: The Funniest Excuse for Being Late to Work — a toddler ransom.
+
+Setup, ransom, toy-oven reveal: one line, 122 characters, easy to say
+out loud to a manager.
+"""
 
 LINE = (
     "Sorry I'm late — my neighbor's toddler hid my car keys, then charged "
